@@ -1,0 +1,47 @@
+# 開発の初め方
+
+
+
+### 1. SkyWay のアプリケーション登録
+
+Skyway Community Edition (無料版) でアカウント登録し、アプリケーション登録を行ってください。
+
+### 2. ソースコードの取得
+
+```
+$ git clone git@github.com:arisucool/as-playground.git
+
+$ npm install
+```
+
+### 3. 環境設定ファイルの編集
+
+環境設定ファイルを開き、SkyWay の API キーを記述してください。
+
+`src/environments/environment.ts`:
+
+```
+export const environment = {
+  production: false,
+  skyWayApiKey: '********************************'
+};
+```
+
+`src/environments/environment.prod.ts`:
+
+```
+export const environment = {
+  production: true,
+  skyWayApiKey: '********************************'
+};
+```
+
+### 4. サーバの起動
+
+以下のようにコマンドを実行してください。
+
+```
+$ ng run dev
+```
+
+開発用サーバが起動しますので、Web ブラウザで https://localhost:4200/ を開いてください。
