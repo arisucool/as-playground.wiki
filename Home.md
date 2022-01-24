@@ -3,5 +3,5 @@
 * [開発の初め方](Dev-GetStarted)
 * [アソビステージの利用規約](https://shop.asobistore.jp/guide/rule) ([魚拓](https://megalodon.jp/2022-0125-0339-38/https://shop.asobistore.jp:443/guide/rule))
 
-※本プロジェクトは、アソビステージの利便性向上のために個人が立ち上げた非公式プロジェクトであり、アソビステージの利用規約を遵守することを前提としています。
+※本プロジェクトは、アソビステージ様と関係のない一個人が立ち上げた非公式プロジェクトであり、アソビステージの利便性向上を目的に、利用規約を遵守したうえで開発しています。
 使用・開発に際しては、[ご承諾事項](https://github.com/arisucool/as-playground#%E3%81%94%E6%89%BF%E8%AB%BE%E4%BA%8B%E9%A0%85-) に必ずご同意ください。
