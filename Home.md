@@ -1,4 +1,7 @@
-この Wiki では、 as-playground の開発者向け情報を掲載します。
+この Wiki では、 as-playground の開発者向け情報を掲載します。利用者向けの情報は[こちら](https://github.com/arisucool/as-playground)から。
 
 * [開発の初め方](Dev-GetStarted)
 * [アソビステージの利用規約](https://shop.asobistore.jp/guide/rule) ([魚拓](https://megalodon.jp/2022-0125-0339-38/https://shop.asobistore.jp:443/guide/rule))
+
+※本プロジェクトは、アソビステージの利便性向上のために個人が立ち上げた非公式プロジェクトであり、アソビステージの利用規約を遵守することを前提としています。
+使用・開発に際しては、[ご承諾事項](https://github.com/arisucool/as-playground#%E3%81%94%E6%89%BF%E8%AB%BE%E4%BA%8B%E9%A0%85-) に必ずご同意ください。
