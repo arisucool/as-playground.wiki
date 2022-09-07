@@ -1,4 +1,4 @@
-# お知らせ
+# as-plaground のお知らせ
 
 最新情報は Twitter ([@arisucool](https://twitter.com/arisucool)) もご覧ください。
 
