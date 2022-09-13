@@ -3,9 +3,9 @@
 ## ユーザ向け
 
 * [使い方](Help-Usage)
-* [ご承諾事項](https://github.com/arisucool/as-playground#%E3%81%94%E6%89%BF%E8%AB%BE%E4%BA%8B%E9%A0%85-)
 * [お知らせ](Help-News)
 * [FAQ](Help-FAQ)
+* [ご承諾事項](https://github.com/arisucool/as-playground#%E3%81%94%E6%89%BF%E8%AB%BE%E4%BA%8B%E9%A0%85-)
 
 
 ## 開発者向け
