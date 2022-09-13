@@ -1,6 +1,6 @@
 # as-playground のお知らせ
 
-最新情報は Twitter ([@arisucool](https://twitter.com/arisucool)) もご覧ください。
+最新情報や障害情報については、 Twitter ([@arisucool](https://twitter.com/arisucool)) もご覧ください。
 
 ## 2022/09/07
 
