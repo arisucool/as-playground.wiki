@@ -6,7 +6,7 @@
 
 * Git
 * Google Chrome
-* Node.js 14+
+* Node.js 16+
 * Visual Studio Code
 
 ## 1. SkyWay のアプリケーション登録
@@ -24,6 +24,7 @@ $ npm install
 ## 3. 環境設定ファイルの編集
 
 環境設定ファイルを開き、SkyWay の API キーを記述してください。
+(SkyWay の開発者登録は、 https://webrtc.ecl.ntt.com/ から無料で行えます。)
 
 `src/environments/environment.ts`:
 
@@ -48,7 +49,7 @@ export const environment = {
 以下のようにコマンドを実行してください。
 
 ```
-$ ng run dev
+$ npm run dev
 ```
 
 開発用サーバが起動しますので、Web ブラウザで https://localhost:4200/ を開いてください。
