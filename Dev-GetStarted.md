@@ -1,8 +1,8 @@
 # 開発の初め方
 
-## お約束
+## 0. お約束
 
-本プロジェクトでは、アソビステージの規約に抵触する違法行為や、運営様のご迷惑となる行為は一切行いません。
+***本プロジェクトでは、アソビステージの規約に抵触する違法行為や、運営様のご迷惑となる行為は一切行いません。***
 
 もし万が一、そのような Pull Request を提出いただいても、拒否をいたします。可否の判断はプロジェクト管理者が行います。あらかじめ、ご了承ください。
 
@@ -57,4 +57,7 @@ $ npm run dev
 
 開発用サーバが起動しますので、Web ブラウザで https://localhost:4200/ を開いてください。
 
-開発に際し、何かご質問・ご相談があれば、 Twitter の [@arisucool](https://twitter.com/arisucool) へDMをお送りください。
+## 6. 開発に際して
+
+* ご質問・ご相談:　Twitter の [@arisucool](https://twitter.com/arisucool) へDMをお送りいただけますと幸いです。
+* 不具合報告:　GitHub の [Issues](https://github.com/arisucool/as-playground/issues) へご投稿いただけますと幸いです。
