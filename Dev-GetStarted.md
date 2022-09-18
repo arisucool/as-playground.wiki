@@ -57,4 +57,4 @@ $ npm run dev
 
 開発用サーバが起動しますので、Web ブラウザで https://localhost:4200/ を開いてください。
 
-開発に際し、何かご質問・ご相談があれば、 [Discussions の Q&A カテゴリ](https://github.com/arisucool/as-playground/discussions/categories/q-a) をお気軽にご利用ください。
+開発に際し、何かご質問・ご相談があれば、 Twitter の [@arisucool](https://twitter.com/arisucool) へDMをお送りください。
