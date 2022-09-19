@@ -1,8 +1,34 @@
 # スタートガイド
 
-アソビステージを視聴する端末は、PC ですか？もしくは iPad などのタブレットですか？
+端末や必要な機能に応じて、以下のどちらかのバージョンをご利用ください。
 
-端末に応じて、以下のどちらかのバージョンをご利用ください。
+* ブックマークレット版
+* Chrome 拡張機能版
+
+違いは以下の通りです。
+
+<table>
+<tr>
+  <th></th>
+  <th>ブックマークレット版</th>
+  <th>Chrome 拡張機能版</th>
+</tr>
+<tr>
+  <th>対応環境</th>
+  <td>ほとんど全てのブラウザ</td>
+  <td>PC版 Google Chrome / Chromium<br>(Windows, macOS, Linux)</td>
+</tr>
+<tr>
+  <th>仕様変更への対応速度</th>
+  <td>早い</td>
+  <td>遅い</td>
+</tr>
+<tr>
+  <th>コメントのスマホ連携</th>
+  <td>閲覧のみ</td>
+  <td>閲覧・投稿</td>
+</tr>
+</table>
 
 ※ 尚、ご利用になられた時点で [ご承諾事項](https://github.com/arisucool/as-playground#%E3%81%94%E6%89%BF%E8%AB%BE%E4%BA%8B%E9%A0%85-) に同意いただいたものといたします。
 
