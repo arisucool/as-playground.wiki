@@ -34,6 +34,9 @@ as-playground には、以下の 2種類があります。
   <td>閲覧・投稿</td>
 </tr>
 <tr>
+  <th></th>
+  <td></td>
+  <td></td>
 </tr>
 <tr>
   <th></th>
