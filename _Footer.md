@@ -4,4 +4,4 @@
 
 ※ as-playground をご使用になるまえに、[ご承諾事項](https://github.com/arisucool/as-playground#%E3%81%94%E6%89%BF%E8%AB%BE%E4%BA%8B%E9%A0%85-) に必ずご同意ください。
 
-※ 開発に際しては、アソビストアおよびアソビステージの[利用規約](https://shop.asobistore.jp/guide/rule)([魚拓](https://megalodon.jp/2022-0125-0339-38/https://shop.asobistore.jp:443/guide/rule)) を遵守するよう心がけております。
+※ 開発に際して、アソビストアおよびアソビステージの[利用規約](https://shop.asobistore.jp/guide/rule)([魚拓](https://megalodon.jp/2022-0125-0339-38/https://shop.asobistore.jp:443/guide/rule)) を遵守するよう心がけておりますが、ご使用はあくまで自己責任でお願いいたします。
