@@ -2,7 +2,7 @@
 
 最新情報や障害情報については、 Twitter ([@arisucool](https://twitter.com/arisucool)) もご覧ください。
 
-トラブルシューティングについては、[FAQ](Help-FAQ) もご覧ください。
+機能の使い方や、トラブルシューティングについては、[FAQ](Help-FAQ) もご覧ください。
 
 ## 2022/09/20
 
