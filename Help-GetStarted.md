@@ -46,6 +46,6 @@ as-playground には、以下の 2種類があります。
 </tr>
 </table>
 
-※ 何か不明な点があれば、[ユーザ向け FAQ]（Help-FAQ) をご覧ください。
+※ 何か不明な点があれば、[ユーザ向け FAQ](Help-FAQ) をご覧ください。
 
 ※ いずれのバージョンでも、ご使用になられた時点で、 [ご承諾事項](https://github.com/arisucool/as-playground#%E3%81%94%E6%89%BF%E8%AB%BE%E4%BA%8B%E9%A0%85-) に同意いただいたものとみなします。
