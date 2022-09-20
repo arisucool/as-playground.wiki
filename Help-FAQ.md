@@ -5,9 +5,9 @@
 ### as-playground は、どこにインストールすればいいのですか？
 
 * PC でアソビステージを閲覧するとき:
-    * PC の Google Chrome にて、インストールしてください。
+    * PC の Google Chrome にて、「ブックマークレット版」または「Chrome拡張機能版」をインストールしてください。
 * iPad / Android タブレットでアソビステージを閲覧するとき:
-    * タブレット の Google Chrome / Safari にて、インストールしてください。
+    * タブレット の Google Chrome / Safari にて、「ブックマークレット」版をインストールしてください。
 
 ## 使い方について
 
