@@ -18,7 +18,9 @@
 
 Skyway Community Edition (無料版) のアカウントを登録し、アプリケーション登録を行ってください。
 
-## 3. ソースコードの取得
+## 3. ソースコードの取得 ・ 依存モジュールのインストール
+
+ホームディレクトリなどでターミナルを開き、以下のコマンドを実行してください。
 
 ```
 $ git clone git@github.com:arisucool/as-playground.git
@@ -48,15 +50,25 @@ export const environment = {
 };
 ```
 
-## 5. サーバの起動
+## 5. 開発用サーバの起動
 
-以下のようにコマンドを実行してください。
+以下のようにコマンドを実行してください。このコマンドにより、ビルドが実行され、開発用サーバが起動します。
 
 ```
 $ npm run dev
 ```
 
-開発用サーバが起動しますので、Web ブラウザで https://localhost:4200/ を開いてください。
+
+以下のように表示されれば、準備完了です。
+```
+** Angular Live Development Server is listening on 0.0.0.0:4200, open your browser on https://localhost:4200/ **
+
+
+✔ Compiled successfully.
+```
+
+
+続けて、Web ブラウザで https://localhost:4200/ を開いてください。
 
 ## 6. 開発に際して
 
