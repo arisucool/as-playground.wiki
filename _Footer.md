@@ -1,4 +1,6 @@
-※ 本プロジェクト (as-playground) は、一個人が立ち上げた非公式プロジェクトです。アソビステージの運営者様 (BANDAI NAMCO Entertainment Inc.) とは一切関係がありません。尚、アソビステージは、アソビストア (BANDAI NAMCO Entertainment Inc.) 様が運営されているサービスであり商標です。
+本プロジェクト (as-playground) は、個人による非公式プロジェクトです。アソビステージの運営者様とは一切の関係がありませんので、問い合わせなどは絶対に行わないよう、お願いいたします。
+
+※ アソビステージは、アソビストア (BANDAI NAMCO Entertainment Inc.) 様が運営されているサービスおよび商標です。
 
 ※ as-playground をご使用になるまえに、本プロジェクトの [ご承諾事項](https://github.com/arisucool/as-playground#%E3%81%94%E6%89%BF%E8%AB%BE%E4%BA%8B%E9%A0%85-) に必ずご同意ください。
 
