@@ -25,6 +25,7 @@ as-playground の領域上部にあるバーをクリックしてください:
 
 <img src="https://user-images.githubusercontent.com/76488298/191300939-ffe5469b-f8d4-4ac7-9ed0-f3667f84c220.png" width="256">
 
+また、スマートフォン連携機能を使用している間は、自動的に非表示になります。
 
 ## スマートフォン連携について
 
