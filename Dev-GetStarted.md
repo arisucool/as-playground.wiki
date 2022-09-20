@@ -75,5 +75,5 @@ $ npm run dev
 ### 全般
 
 * ご質問・ご相談:　Twitter の [@arisucool](https://twitter.com/arisucool) へDMをお送りいただけますと幸いです。
+* トラブルシューティング: [ユーザ向け FAQ](Help-FAQ) および [開発者用 FAQ](Dev-FAQ) をご覧ください。
 * 不具合報告:　GitHub の [Issues](https://github.com/arisucool/as-playground/issues) へご投稿いただけますと幸いです。
-* トラブルシューティング: [FAQ](Help-FAQ) および [開発者用 FAQ](Dev-FAQ) をご覧ください。
