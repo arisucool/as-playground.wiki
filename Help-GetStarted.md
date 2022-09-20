@@ -19,9 +19,14 @@
   <td>PC版 Google Chrome / Chromium<br>(Windows, macOS, Linux)</td>
 </tr>
 <tr>
+  <th>起動方法</th>
+  <td>手動 &nbsp;<sub>(毎回、ブックマークレットをクリック)</sub></td>
+  <td>自動</td>
+</tr>
+<tr>
   <th>仕様変更への対応速度</th>
   <td>早い</td>
-  <td>遅い</td>
+  <td>遅い &nbsp;<sub> (Google による審査待ちがあるため)</sub></td>
 </tr>
 <tr>
   <th>コメントのスマホ連携</th>
@@ -30,7 +35,7 @@
 </tr>
 </table>
 
-※ 尚、ご利用になられた時点で [ご承諾事項](https://github.com/arisucool/as-playground#%E3%81%94%E6%89%BF%E8%AB%BE%E4%BA%8B%E9%A0%85-) に同意いただいたものといたします。
+※ いずれのバージョンでも、ご使用になられた時点で、 [ご承諾事項](https://github.com/arisucool/as-playground#%E3%81%94%E6%89%BF%E8%AB%BE%E4%BA%8B%E9%A0%85-) に同意いただいたものとみなします。
 
 ## ブックマークレット版　 (全ての端末向け)
 
