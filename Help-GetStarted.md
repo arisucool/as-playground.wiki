@@ -1,11 +1,12 @@
 # スタートガイド
 
-as-playground には、以下の 2種類があります。
+as-playground には、以下の2種類があります。
 
 * ブックマークレット版
 * Chrome 拡張機能版
 
-以下の表をご覧になって、端末や必要な機能に応じて、どちらかを選択してください。
+以下の表をご覧になって、お使いになる環境や必要な機能に応じて、どちらかを選択してください。
+
 さらに、表の末尾にある「インストール」 をクリックしてください。
 
 <table>
@@ -19,11 +20,6 @@ as-playground には、以下の 2種類があります。
   <th>アソビステージを<br>ご覧になる環境</th>
   <td>PC または タブレット<br><sub>(Windows, macOS, Linux, Android, iPadOS)</sub></td>
   <td>PC<br><sub>(Windows, macOS, Linux)</sub></td>
-</tr>
-<tr>
-  <th>対応環境</th>
-  <td>殆ど全てのブラウザ</td>
-  <td>PC版 Google Chrome / Chromium</td>
 </tr>
 <tr>
   <th>起動方法</th>
