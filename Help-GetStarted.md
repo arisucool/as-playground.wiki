@@ -14,10 +14,16 @@ as-playground には、以下の 2種類があります。
   <th>ブックマークレット版</th>
   <th>Chrome 拡張機能版</th>
 </tr>
+
+<tr>
+  <th>アソビステージを<br>ご覧になる環境</th>
+  <td>PC または タブレット<br><sub>(Windows, macOS, Linux, Android, iPadOS)</sub></td>
+  <td>PC<br><sub>(Windows, macOS, Linux)</sub></td>
+</tr>
 <tr>
   <th>対応環境</th>
-  <td>ほとんど全てのブラウザ</td>
-  <td>PC版 Google Chrome / Chromium<br>(Windows, macOS, Linux)</td>
+  <td>殆ど全てのブラウザ</td>
+  <td>PC版 Google Chrome / Chromium</td>
 </tr>
 <tr>
   <th>起動方法</th>
