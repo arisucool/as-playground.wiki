@@ -1,9 +1,10 @@
 # as-playground の構造
+※ 一部簡略化しています。
+
+※ WebRTC は、あくまで、本人の端末間でコメントデータ (文字列) を転送するために使用しています。詳しくは、[ユーザ向け FAQ](Help-FAQ#技術的な補足情報) もご参照ください。
 
 ## 基本 (ブックマークレット版)
 基本的には、イベント名、コメントデータ、現在の再生位置 (各コメントのタイミングを知るため) のみ取得しています。
-
-※ WebRTC は、あくまで、本人の端末間でコメントデータ (文字列) を転送するために使用しています。詳しくは、[ユーザ向け FAQ](Help-FAQ#技術的な補足情報) もご参照ください。
 
 ```mermaid
 flowchart TB;
@@ -29,7 +30,7 @@ end
 Bookmarklet--"AsBridge を<br>ページ内に注入"-->AsBridge
 AsPage--"DOM (コメントデータ, 再生位置)"-->AsBridge
 
-AsBridge--"postMessage (コメントデータ)"-->HostComponent
+AsBridge--"postMessage (コメントデータ, 再生位置)"-->HostComponent
 HostComponent--"postMessage (制御)"-->AsBridge
 
 AsCommentServer--"WebSocket (コメントデータ)"-->AsPage
@@ -75,7 +76,7 @@ ChromeExtension--"WebSocketHook を<br>ページ内に注入"-->WebSocketHook
 WebSocketHook<--"WebSocket (コメントデータ)"-->HostComponent
 AsPage--"DOM (再生位置)"-->AsBridge
 
-AsBridge--"postMessage (コメントデータ)"-->HostComponent
+AsBridge--"postMessage (再生位置)"-->HostComponent
 HostComponent--"postMessage (制御)"-->AsBridge
 
 AsCommentServer<--"WebSocket (コメントデータ)"-->WebSocketHook<--"WebSocket (コメントデータ)"-->AsPage
