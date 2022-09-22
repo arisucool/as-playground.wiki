@@ -27,7 +27,7 @@ subgraph AsServer["AS*BI STAGE のサーバ"]
 end
 
 Bookmarklet--"AsBridge を<br>ページ内に注入"-->AsBridge
-AsPage<--"DOM"-->AsBridge
+AsPage--"DOM (コメントデータ, 再生位置)"-->AsBridge
 
 AsBridge--"postMessage (コメントデータ)"-->HostComponent
 HostComponent--"postMessage (制御)"-->AsBridge
@@ -72,7 +72,8 @@ end
 
 ChromeExtension--"AsBridge を<br>ページ内に注入"-->AsBridge
 ChromeExtension--"WebSocketHook を<br>ページ内に注入"-->WebSocketHook
-AsPage<--"DOM"-->AsBridge
+WebSocketHook<--"WebSocket (コメントデータ)"-->HostComponent
+AsPage--"DOM (再生位置)"-->AsBridge
 
 AsBridge--"postMessage (コメントデータ)"-->HostComponent
 HostComponent--"postMessage (制御)"-->AsBridge
@@ -85,6 +86,6 @@ subgraph Viewer["Viewer (本人のスマートフォン等) のブラウザ"]
   end
 end
 
-HostComponent--"WebRTC (コメントデータ)"-->ViewerComponent
+HostComponent<--"WebRTC (コメントデータ)"-->ViewerComponent
 ```
 
