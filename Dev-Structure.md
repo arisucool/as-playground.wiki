@@ -1,5 +1,6 @@
 # as-playground の構造
-※ 一部簡略化しています。
+
+as-playground の構成要素や構造をチャートで表しています。ただし、わかりやすさのために一部簡略化している場合があります。
 
 ※ WebRTC は、あくまで、本人の端末間でコメントデータ (文字列) を転送するために使用しています。詳しくは、[ユーザ向け FAQ](Help-FAQ#技術的な補足情報) もご参照ください。
 
@@ -15,7 +16,7 @@ subgraph Host["Host (PC or タブレットなど) のブラウザ"]
     AsBridge
     
     subgraph HostAngularApp["Iframe (Angular App)"]
-      HostComponent
+      HostComponent["HostComponent<br>(コメントの分析、コメントのオーバレイ表示)"]
     end
   end
   
@@ -37,7 +38,7 @@ AsCommentServer--"WebSocket (コメントデータ)"-->AsPage
 
 subgraph Viewer["Viewer (本人のスマートフォン等) のブラウザ"]
   subgraph ViewerAngularApp["Angular App"]
-    ViewerComponent
+    ViewerComponent["Viewer Component<br>(コメントの閲覧)"]
   end
 end
 
@@ -61,7 +62,7 @@ subgraph Host["Host (PC or タブレットなど) のブラウザ"]
     WebSocketHook
     
     subgraph HostAngularApp["Iframe (Angular App)"]
-      HostComponent
+      HostComponent["HostComponent<br>(コメントの分析、コメントのオーバレイ表示)"]
     end
   end
   
@@ -83,7 +84,7 @@ AsCommentServer<--"WebSocket (コメントデータ)"-->WebSocketHook<--"WebSock
 
 subgraph Viewer["Viewer (本人のスマートフォン等) のブラウザ"]
   subgraph ViewerAngularApp["Angular App"]
-    ViewerComponent
+    ViewerComponent["Viewer Component<br>(コメントの閲覧・投稿)"]
   end
 end
 
