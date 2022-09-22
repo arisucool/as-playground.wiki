@@ -72,10 +72,10 @@ ChromeExtension--"AsBridge を<br>ページ内に注入"-->AsBridge
 ChromeExtension--"WebSocketHook を<br>ページ内に注入"-->WebSocketHook
 AsPage<--"DOM"-->AsBridge
 
-AsCommentServer<--"WebSocket (コメントデータ)"-->WebSocketHook<--"WebSocket (コメントデータ)"-->AsPage
-
 AsBridge--"postMessage (コメントデータ)"-->HostComponent
 HostComponent--"postMessage (制御)"-->AsBridge
+
+AsCommentServer<--"WebSocket (コメントデータ)"-->WebSocketHook<--"WebSocket (コメントデータ)"-->AsPage
 
 subgraph Viewer["Viewer (本人のスマートフォン等) のブラウザ"]
   subgraph ViewerAngularApp["Angular App"]
