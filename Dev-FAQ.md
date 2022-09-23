@@ -9,7 +9,7 @@
 
 最低限の動作は、テストページで行えます。
 
-`https://localhost:4200/assets/test.html` を開いた状態で、ローカルのブックマークレットを起動してください。
+https://arisucool.github.io/as-playground/assets/test.html または `https://localhost:4200/assets/test.html` を開いた状態で、ローカルのブックマークレットを起動してください。
 
 ## 開発時のトラブルシューティング
 
