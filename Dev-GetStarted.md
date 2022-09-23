@@ -1,4 +1,4 @@
-# as-playground の開発の初め方
+# as-playground の開発スタートガイド
 
 ## 0. お約束
 
@@ -79,7 +79,7 @@ $ npm run dev
 ソースコードを変更したときは、原則として、再ビルドが自動的に実行され、ブラウザ上に変更が自動反映されます。
 従って、ページの再読み込みは必要ありません。
 
-ただし、 `as-bridge.js` を編集したときは、以下の方法で as-playground を再実行してください。
+ただし、 [`as-bridge.js`](https://github.com/arisucool/as-playground/blob/master/src/assets/as-bridge.js) を編集したときは、以下の方法で as-playground を再実行してください。
 
 * ブックマークレット版:
   * ブックマークレットを再度クリックしてください。
