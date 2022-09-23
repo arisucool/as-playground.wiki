@@ -10,7 +10,7 @@
 ## 1. ソフトウェアのインストール
 
 * Git
-* Google Chrome
+* Google Chrome / Chromium
 * Node.js 16+
 * Visual Studio Code
 
