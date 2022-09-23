@@ -10,6 +10,6 @@
 
 ## 開発者向け
 
-* [開発の初め方](Dev-GetStarted)
+* [開発スタートガイド](Dev-GetStarted)
 * [開発者向け FAQ](Dev-FAQ)
 * [構造](Dev-Structure)
