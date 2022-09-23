@@ -59,7 +59,7 @@ $ npm run dev
 ```
 
 
-以下のように表示されれば、準備完了です。
+以下のように表示されれば、準備完了です。(サーバを起動したままで開発作業を行なってください。)
 ```
 ** Angular Live Development Server is listening on 0.0.0.0:4200, open your browser on https://localhost:4200/ **
 
@@ -67,13 +67,24 @@ $ npm run dev
 ✔ Compiled successfully.
 ```
 
-
 続けて、Web ブラウザで https://localhost:4200/ を開いてください。
 
 ## 6. 開発に際して
 
-### 全般
+### ソースコード編集時の自動ビルドについて
 
-* ご質問・ご相談:　Twitter の [@arisucool](https://twitter.com/arisucool) へDMをお送りいただけますと幸いです。
+ソースコードを変更したときは、原則として、再ビルドが自動的に実行され、ブラウザ上に変更が自動反映されます。
+従って、ページの再読み込みは必要ありません。
+
+ただし、 `as-bridge.js` を編集したときは、以下の方法で as-playground を再実行してください。
+
+* ブックマークレット版:
+  * ブックマークレットを再度クリックしてください。
+* Chrome 拡張機能版:
+  * Chrome 拡張機能の管理画面から [更新] ボタンをクリックしたのち、アソビステージのページを再読み込みしてください。
+
+### 困ったときは？
+
 * トラブルシューティング: [ユーザ向け FAQ](Help-FAQ) および [開発者向け FAQ](Dev-FAQ) をご覧ください。
+* ご質問・ご相談:　Twitter の [@arisucool](https://twitter.com/arisucool) へDMをお送りいただけますと幸いです。
 * 不具合報告:　GitHub の [Issues](https://github.com/arisucool/as-playground/issues) へご投稿いただけますと幸いです。
